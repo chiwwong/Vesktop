@@ -68,3 +68,4 @@ The official Discord Desktop app is very resource heavy compared to Discord in y
 This is just a random idea I (V) got, and might not actually ever be finished heh
 
 Gluon also seems very attractive for this because of how lightweight it can be and because unlike electron, streaming just works out of the box like in any chromium browser. However, at the time of writing this, it still lacks some features necessary to make it work (synchronous ipc or a way to get node process variables into the onLoad function for instance, plus onLoad seems to load a little too late sometimes)
+ 
