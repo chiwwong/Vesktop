@@ -1,17 +1,21 @@
 name: Release
-
 on:
-    push:
-        tags:
-            - v*
+  workflow_dispatch:
+  push:
+    branches:
+      - '*'
 
 jobs:
     release:
         runs-on: ${{ matrix.os }}
 
         strategy:
-            matrix:
-                os: [macos-latest, ubuntu-latest, windows-latest]
+          matrix:
+            # We explicitly use macos-13 to ensure an Intel (x64) build runner
+            os: [macos-13]
+            include:
+              - os: macos-13
+                platform: mac
 
         steps:
             - name: Check out Git repository
